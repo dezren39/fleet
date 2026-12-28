@@ -365,7 +365,7 @@ jobs:
     name: "run (${{ matrix.repo }} #${{ matrix.idx }})"
     needs: setup
     # blacksmith (kept, disabled 2026-12-28): runs-on: ${{ inputs.runner == 'blacksmith' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-24.04' }}
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     # The input is clamped into range so an out-of-range value can
     # never set an absurd timeout; the validate step then fails the
     # run fast with the reason.
